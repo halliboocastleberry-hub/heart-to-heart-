@@ -141,5 +141,5 @@ window.addEventListener('online', render); window.addEventListener('offline', re
 root.innerHTML = `<div class="empty" style="padding-top:30vh"><div class="spinner" aria-label="Loading"></div><p class="muted">Opening Our Diary…</p></div>`;
 load();
 render();
-if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('/sw.js').catch(() => {});
+if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
 export { store, save };

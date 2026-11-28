@@ -2,11 +2,11 @@
   "name": "Heart to Heart — A Love to Remember",
   "short_name": "Heart to Heart",
   "description": "A private place that's just for the two of you. A SiteStyles App Experience.",
-  "start_url": "/#/diary",
+  "start_url": "./#/diary",
   "display": "standalone",
   "background_color": "#171219",
   "theme_color": "#171219",
   "icons": [
-    { "src": "/assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
   ]
 }
