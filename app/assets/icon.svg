@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- PLACEHOLDER icon slot. Not an approved logo. Replace with the final Heart to Heart mark. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B91C35"/><stop offset="1" stop-color="#741525"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7E2B6"/><stop offset="1" stop-color="#B98D4A"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M256 400 C150 330 104 274 104 206 C104 160 140 124 184 124 C216 124 240 142 256 168 C272 142 296 124 328 124 C372 124 408 160 408 206 C408 274 362 330 256 400Z" fill="none" stroke="url(#g)" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M150 262 H206 L226 222 L252 300 L276 246 L292 262 H362" fill="none" stroke="#FFF5E7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
